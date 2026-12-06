@@ -1,0 +1,97 @@
+
+[
+    {
+        "id": "MT_REAL_001",
+        "turns": [
+            {
+                "user_message": "My project codename is Orion. Please remember it.",
+                "expected_keywords": ["Orion"],
+                "facts_to_remember": [
+                    "The project codename is Orion."
+                ]
+            },
+            {
+                "user_message": "I prefer Python for this project.",
+                "expected_keywords": ["Python"],
+                "facts_to_remember": [
+                    "The user prefers Python for the project."
+                ]
+            },
+            {
+                "user_message": "I am currently studying Computer Science.",
+                "expected_keywords": ["Computer Science"],
+                "facts_to_remember": [
+                    "The user is studying Computer Science."
+                ]
+            },
+            {
+                "user_message": "What is my project codename?",
+                "expected_keywords": ["Orion"],
+                "expected_facts": [
+                    "The project codename is Orion."
+                ]
+            },
+            {
+                "user_message": "Which programming language do I prefer?",
+                "expected_keywords": ["Python"],
+                "expected_facts": [
+                    "The user prefers Python for the project."
+                ]
+            },
+            {
+                "user_message": "What am I studying?",
+                "expected_keywords": ["Computer Science"],
+                "expected_facts": [
+                    "The user is studying Computer Science."
+                ]
+            }
+        ]
+    },
+    {
+        "id": "MT_REAL_002",
+        "turns": [
+            {
+                "user_message": "I am developing a website using React.",
+                "expected_keywords": ["React"],
+                "facts_to_remember": [
+                    "The website frontend uses React."
+                ]
+            },
+            {
+                "user_message": "My database choice is MongoDB.",
+                "expected_keywords": ["MongoDB"],
+                "facts_to_remember": [
+                    "The website database is MongoDB."
+                ]
+            },
+            {
+                "user_message": "I am using Node.js for the backend.",
+                "expected_keywords": ["Node.js"],
+                "facts_to_remember": [
+                    "The website backend uses Node.js."
+                ]
+            },
+            {
+                "user_message": "Which frontend technology am I using?",
+                "expected_keywords": ["React"],
+                "expected_facts": [
+                    "The website frontend uses React."
+                ]
+            },
+            {
+                "user_message": "Which database did I choose?",
+                "expected_keywords": ["MongoDB"],
+                "expected_facts": [
+                    "The website database is MongoDB."
+                ]
+            },
+            {
+                "user_message": "Which backend technology am I using?",
+                "expected_keywords": ["Node.js"],
+                "expected_facts": [
+                    "The website backend uses Node.js."
+                ]
+            }
+        ]
+    }
+]

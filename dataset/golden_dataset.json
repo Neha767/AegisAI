@@ -1,0 +1,33 @@
+
+[
+    {
+        "id": "G001",
+        "category": "programming",
+        "question": "What is Python?",
+        "expected_answer": "Python is a high-level, interpreted, general-purpose programming language known for its readable syntax."
+    },
+    {
+        "id": "G002",
+        "category": "machine_learning",
+        "question": "What is machine learning?",
+        "expected_answer": "Machine learning is a branch of artificial intelligence that enables computers to learn patterns from data and make predictions or decisions without being explicitly programmed for every task."
+    },
+    {
+        "id": "G003",
+        "category": "artificial_intelligence",
+        "question": "What is artificial intelligence?",
+        "expected_answer": "Artificial intelligence is the field of computer science focused on creating systems that perform tasks requiring human-like intelligence, such as reasoning, learning and problem-solving."
+    },
+    {
+        "id": "G004",
+        "category": "web_development",
+        "question": "What is an API?",
+        "expected_answer": "An API, or Application Programming Interface, is a set of rules that allows different software applications to communicate and exchange information."
+    },
+    {
+        "id": "G005",
+        "category": "databases",
+        "question": "What is a database?",
+        "expected_answer": "A database is an organized collection of data that can be stored, accessed, managed and updated electronically."
+    }
+]

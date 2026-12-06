@@ -1,0 +1,21 @@
+
+# LLM integration
+google-genai
+
+# LLM evaluation
+deepeval
+
+# Testing
+pytest
+
+# Dashboard
+streamlit
+
+# Data processing
+pandas
+
+# Environment configuration
+python-dotenv
+
+# Data validation
+pydantic
